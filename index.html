@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Doce Pão Bistrô | Criciúma</title>
+<meta name="description" content="Doce Pão Bistrô em Criciúma: bolinhos, salgados, bolos, doces, prato do almoço e sanduíches. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--az:#10243d;--az2:#0b1a2d;--am:#f6c40f;--vm:#d9342b;--tq:#1f9aa3;--cr:#fff8e4;--tx:#1d1a14}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,sans-serif;color:var(--tx);background:var(--cr);line-height:1.5;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Luckiest Guy',cursive;font-weight:400;letter-spacing:.01em;line-height:1.08}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:64px 0}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;background:var(--am);color:var(--az2);font-weight:800;text-decoration:none;border:3px solid var(--az2);box-shadow:4px 4px 0 var(--az2);border-radius:6px}
+.bt.vm{background:var(--vm);color:#fff;border-color:#fff;box-shadow:4px 4px 0 var(--az2)}
+.nav{background:var(--az2);color:#fff;padding:10px 0;position:sticky;top:0;z-index:20}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.nav b{font-family:'Luckiest Guy';font-weight:400;font-size:1.3rem;color:var(--am)}
+.nav .bt{min-height:40px;padding:6px 16px;font-size:.9rem}
+.hero{background:var(--az);color:#fff;padding:0}
+.hero .wrap{width:100%;display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.hero .pic{aspect-ratio:1/1;max-height:520px;width:100%;overflow:hidden}
+.hero .pic img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:36px 20px 52px}
+.hero .tag{display:inline-block;background:var(--am);color:var(--az2);font-weight:800;font-size:.85rem;padding:4px 12px;margin-bottom:16px;transform:rotate(-2deg)}
+.hero h1{font-size:clamp(2.4rem,11vw,4.6rem);color:#fff;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--am)}
+.hero p{max-width:34em;color:#e8edf4;margin-bottom:24px}
+.hero .bs{display:flex;gap:12px;flex-wrap:wrap}
+.hero .bs .o{color:#fff;border-color:#fff;background:transparent;box-shadow:none}
+.faixa{background:var(--am);color:var(--az2);padding:18px 0;border-block:4px solid var(--az2)}
+.faixa .wrap{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:center;font-weight:800;text-align:center}
+.faixa b{font-family:'Luckiest Guy';font-weight:400;font-size:1.6rem}
+.ey{font-weight:800;color:var(--vm);letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;margin-bottom:8px}
+h2{font-size:clamp(2rem,8vw,3.2rem);color:var(--az);margin-bottom:12px}
+.lead{max-width:36em;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border:3px solid var(--az2);box-shadow:6px 6px 0 var(--tq);border-radius:8px;overflow:hidden;min-width:0}
+.card .pic img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.card .ct{padding:20px}
+.card h3{font-size:1.7rem;color:var(--az);margin-bottom:6px}
+.card p{margin-bottom:16px}
+.casa{background:var(--az);color:#fff}
+.casa h2{color:var(--am)}
+.casa .grid{gap:28px}
+.casa .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border:4px solid var(--am);border-radius:6px}
+.casa .sal{margin-top:16px}
+.casa p{color:#e8edf4;margin-bottom:14px}
+.frase{background:var(--vm);color:#fff;text-align:center;padding:72px 0}
+.frase p{font-family:'Luckiest Guy';font-size:clamp(1.8rem,8vw,3.6rem);line-height:1.15;max-width:18em;margin-inline:auto}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal div{overflow:hidden;border-radius:6px;border:3px solid var(--az2)}
+.gal img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover}
+.dep{background:#fff}
+.dep .grid{gap:18px}
+.dep blockquote{background:var(--cr);border:3px solid var(--az2);border-left:10px solid var(--am);padding:20px;border-radius:6px}
+.dep cite{display:block;margin-top:10px;font-style:normal;font-weight:800;color:var(--az)}
+.st{color:#a87d00;letter-spacing:2px}
+.ped{background:var(--tq);color:#fff}
+.ped h2{color:#fff}
+form[data-pedido]{background:var(--cr);color:var(--tx);padding:24px;border:4px solid var(--az2);border-radius:8px;box-shadow:8px 8px 0 var(--az2);max-width:640px}
+form fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:18px}
+form legend{font-family:'Luckiest Guy';font-size:1.5rem;color:var(--az);margin-bottom:10px}
+form label:has(input[type=checkbox]){display:flex;align-items:center;padding:10px 14px;background:#fff;border:3px solid var(--az2);border-radius:6px;font-weight:600}
+form label:has(input[type=checkbox]:checked){background:var(--am);color:var(--az2);font-weight:800}
+form label:has(:focus-visible){outline:3px solid var(--vm);outline-offset:2px}
+form input[type=text]{border:3px solid var(--az2);border-radius:6px;padding:10px 12px;margin:6px 0 16px;font-family:inherit;background:#fff}
+form [data-msg]{background:#fff;border:2px dashed var(--az);padding:12px;margin-bottom:16px;border-radius:6px;font-size:.95rem}
+.duv details{border-bottom:3px solid var(--az2);padding:6px 0}
+.duv summary{font-weight:800;font-size:1.1rem;color:var(--az)}
+.duv details p{padding:4px 0 14px;max-width:40em}
+.hor{background:var(--az2);color:#fff}
+.hor h2{color:var(--am)}
+.hor .grid{gap:32px}
+.hor ul{list-style:none;padding:0}
+.hor li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #35506f}
+.hor .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border:4px solid var(--am);border-radius:6px}
+.hor .bt{margin-top:20px}
+footer{background:var(--az2);color:#b8c4d4;text-align:center;padding:24px 20px 96px;font-size:.9rem;border-top:1px solid #35506f}
+.fix{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;transform:translateY(170%);transition:transform .3s}
+.fix.on{transform:none}
+.fix .bt{width:100%}
+@media(min-width:900px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);width:100%;min-height:600px;align-items:stretch}
+ .hero .tx{padding:80px 48px 80px max(20px,calc((100vw - 1120px)/2));align-self:center}
+ .hero .pic{aspect-ratio:auto;max-height:none;height:100%;order:2}
+ .grid.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .casa .grid,.hor .grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+ .gal{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .dep .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .fix{display:none}
+}
+</style></head><body>
+<header class="nav"><div class="wrap"><b>Doce Pão</b><a data-btn data-botao-topo class="bt" href="#pedido">Montar pedido</a></div></header>
+<section class="hero"><div class="wrap">
+ <div class="pic" data-abre="0"><img src="img/hero.jpg" alt="Bolinhos assados em fileira numa caixa" width="1000" height="1000"></div>
+ <div class="tx"><span class="tag" data-abre="1">Criciúma · Santa Bárbara</span>
+ <h1 data-abre="2">Doce Pão <em>Bistrô</em></h1>
+ <p data-abre="3">Bolinhos assados, salgados, bolos, doces e prato do almoço, tudo no mesmo balcão. Escolha e peça pelo WhatsApp.</p>
+ <div class="bs" data-abre="4" data-cta-topo><a data-btn class="bt" href="https://wa.me/5548988392876?text=Oi%2C%20Doce%20P%C3%A3o%20Bistr%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="bt o" href="#vitrine">Ver a vitrine</a></div></div>
+</div></section>
+<div class="faixa"><div class="wrap"><span><b>4,5</b> no Google</span><span><b>547</b> avaliações</span><span>Segunda a sábado, 6h30 às 19h30</span></div></div>
+<section id="vitrine"><div class="wrap"><p class="ey">Vitrine</p><h2>O que tem no balcão</h2><p class="lead">Seis dos preferidos da casa. Toque no que quer e o pedido já vai escrito no WhatsApp. Valores e o que tem hoje, a casa responde na conversa.</p>
+<div class="grid c3"><article class="card" data-entra="foto"><div class="pic"><img src="img/bolinhos.jpg" alt="Bolinhos assados" loading="lazy" width="1000" height="800"></div><div class="ct"><h3>Bolinhos assados</h3><p>Fornada assada, arrumada em fileira.</p><a data-btn class="bt" href="https://wa.me/5548988392876?text=Oi%2C%20Doce%20P%C3%A3o%20Bistr%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20pedir%20bolinhos%20assados.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/salgados.jpg" alt="Salgados de forno" loading="lazy" width="1000" height="800"></div><div class="ct"><h3>Salgados de forno</h3><p>Assados, dourados, em fileira.</p><a data-btn class="bt" href="https://wa.me/5548988392876?text=Oi%2C%20Doce%20P%C3%A3o%20Bistr%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20pedir%20salgados%20de%20forno.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/bolos.jpg" alt="Bolos da vitrine" loading="lazy" width="1000" height="800"></div><div class="ct"><h3>Bolos da vitrine</h3><p>Prateleiras de bolos decorados na vitrine.</p><a data-btn class="bt" href="https://wa.me/5548988392876?text=Oi%2C%20Doce%20P%C3%A3o%20Bistr%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20pedir%20bolo.%20Quais%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/doces.jpg" alt="Doces e tortas" loading="lazy" width="1000" height="800"></div><div class="ct"><h3>Doces e tortas</h3><p>Fatias, tortas e doces na vitrine.</p><a data-btn class="bt" href="https://wa.me/5548988392876?text=Oi%2C%20Doce%20P%C3%A3o%20Bistr%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20pedir%20doces%20e%20tortas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/prato.jpg" alt="Prato com fritas" loading="lazy" width="1000" height="800"></div><div class="ct"><h3>Prato com fritas</h3><p>Prato do almoço com fritas, arroz e salada.</p><a data-btn class="bt" href="https://wa.me/5548988392876?text=Oi%2C%20Doce%20P%C3%A3o%20Bistr%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20o%20prato%20do%20almo%C3%A7o.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/sanduiche.jpg" alt="Sanduíche no prato" loading="lazy" width="1000" height="800"></div><div class="ct"><h3>Sanduíche no prato</h3><p>Servido no prato com alface.</p><a data-btn class="bt" href="https://wa.me/5548988392876?text=Oi%2C%20Doce%20P%C3%A3o%20Bistr%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20sandu%C3%ADche.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="casa"><div class="wrap"><div class="grid"><div><p class="ey" style="color:var(--am)">A casa</p><h2>Fachada amarela, porta aberta</h2><p>A Doce Pão fica na R. Domênico Sônego, 450, no Santa Bárbara, perto da Prefeitura. É só procurar o letreiro colorido e o toldo listrado.</p><p>Por dentro, balcão de vidro, luminárias pretas e flores amarelas na mesa. Dá para tomar um café, almoçar ou levar para casa.</p><div class="sal" data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Salão com balcão de vidro e luminárias" loading="lazy" width="1200" height="800"></div></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada amarela da Doce Pão com toldo listrado" loading="lazy" width="1200" height="900"></div></div></div></div></section>
+<section class="frase"><div class="wrap"><p data-palavras>Café, doce, salgado e almoço no mesmo lugar.</p></div></section>
+<section><div class="wrap"><p class="ey">Galeria</p><h2>Dá água na boca</h2><p class="lead">Um pouco do que o pessoal vê quando chega.</p><div class="gal"><div class="g0"><img src="img/g-letreiro.jpg" alt="Letreiro colorido da Doce Pão" loading="lazy" width="900" height="700"></div><div class="g1"><img src="img/g-mesa.jpg" alt="Mesa do bistrô com o cardápio de mesa" loading="lazy" width="900" height="700"></div><div class="g2"><img src="img/g-flores.jpg" alt="Sanduíche e flores amarelas na mesa" loading="lazy" width="900" height="700"></div><div class="g3"><img src="img/g-balcao.jpg" alt="Balcão do salão com flores" loading="lazy" width="900" height="700"></div><div class="g4"><img src="img/g-geladeira.jpg" alt="Geladeira de bebidas e doces" loading="lazy" width="900" height="700"></div><div class="g5"><img src="img/salgados.jpg" alt="Salgados assados em fileira" loading="lazy" width="900" height="700"></div></div></div></section>
+<section class="dep"><div class="wrap"><p class="ey">Depoimentos</p><h2>Quem deu 5 estrelas</h2><p class="lead">Avaliações de clientes no Google.</p><div class="grid">
+<blockquote><p class="st" aria-hidden="true">★★★★★</p><p>Ambiente aconchegante, muita variedade de gostosuras, doces salgados, torta , pães.</p><cite>Adriana S. · no Google</cite></blockquote>
+<blockquote><p class="st" aria-hidden="true">★★★★★</p><p>Ambiente fantástico, muitas delícias. Atendimento impecável e um abraço especial para Fabi, super simpática e profissional</p><cite>Lucas C. · no Google</cite></blockquote>
+<blockquote><p class="st" aria-hidden="true">★★★★★</p><p>Maravilhosa, um almocinho saboroso e fresco. Recomendo.🍛♥️</p><cite>Elis C. · no Google</cite></blockquote></div></div></section>
+<section class="ped" id="pedido"><div class="wrap"><p class="ey" style="color:var(--az2)">Monte o pedido</p><h2>Escolha e mande</h2><p class="lead">Marque o que quer. A mensagem se escreve sozinha e abre no WhatsApp.</p>
+<form data-pedido="5548988392876" data-oi="Oi, Doce Pão Bistrô! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="bolinhos assados" checked>Bolinhos assados</label><label><input type="checkbox" value="salgados de forno">Salgados de forno</label><label><input type="checkbox" value="bolo">Bolo</label><label><input type="checkbox" value="doces e tortas">Doces e tortas</label><label><input type="checkbox" value="prato do almoço">Prato do almoço</label><label><input type="checkbox" value="sanduíche">Sanduíche</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Doce Pão Bistrô! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt vm" href="https://wa.me/5548988392876" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="wrap"><p class="ey">Dúvidas</p><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Monte o pedido acima ou toque em "Pedir no WhatsApp" no item. A mensagem já vai pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sábado, das 6h30 às 19h30. Domingo fechado.</p></details>
+<details><summary>Onde fica?</summary><p>R. Domênico Sônego, 450, Santa Bárbara, Criciúma, ao lado da Prefeitura.</p></details>
+<details><summary>O que tem hoje?</summary><p>A vitrine muda ao longo do dia. Pergunte no WhatsApp o que tem agora.</p></details></div></section>
+<section class="hor"><div class="wrap"><div class="grid"><div><p class="ey" style="color:var(--am)">Horário e endereço</p><h2>Passe por aqui</h2>
+<ul><li><span>Segunda a sexta</span><b>6h30 às 19h30</b></li><li><span>Sábado</span><b>6h30 às 19h30</b></li><li><span>Domingo</span><b>Fechado</b></li></ul>
+<p style="margin-top:16px">R. Domênico Sônego, 450 · Santa Bárbara · Criciúma, SC</p><a data-btn class="bt" href="https://www.google.com/maps/search/?api=1&query=Doce%20P%C3%A3o%20Bistr%C3%B4%20R.%20Dom%C3%AAnico%20S%C3%B4nego%2C%20450%20Crici%C3%BAma%20SC" target="_blank" rel="noopener">Abrir no mapa</a></div>
+<div data-entra="foto"><div class="pic"><img src="img/g-letreiro.jpg" alt="Letreiro da Doce Pão" loading="lazy" width="900" height="700"></div></div></div></div></section>
+<footer>Doce Pão Bistrô · Criciúma, SC</footer>
+<div class="fix" id="fix"><a data-btn class="bt vm" href="https://wa.me/5548988392876?text=Oi%2C%20Doce%20P%C3%A3o%20Bistr%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fix').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
